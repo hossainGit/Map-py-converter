@@ -1,0 +1,6 @@
+{
+  "name": "MazeForge",
+  "description": "A high-precision maze designer with an 8000x2000px super-wide canvas and Python code export capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
